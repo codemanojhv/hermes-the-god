@@ -1,0 +1,16 @@
+[Unit]
+Description=Hermes Co-Founder Sync API
+After=network.target
+
+[Service]
+Type=simple
+User=azureuser
+WorkingDirectory=/home/azureuser/hermes-the-god/sync-api
+ExecStart=/usr/bin/python3 /home/azureuser/hermes-the-god/sync-api/server.py --port 9120 --host 0.0.0.0
+Restart=always
+RestartSec=10
+Environment=SYNC_API_PORT=9120
+Environment=SYNC_API_HOST=0.0.0.0
+
+[Install]
+WantedBy=multi-user.target

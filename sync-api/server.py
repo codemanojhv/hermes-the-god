@@ -253,7 +253,10 @@ def trigger_notification(data: NotifyRequest):
 
 if __name__ == "__main__":
     import uvicorn
-    port = int(os.environ.get("SYNC_API_PORT", 9120))
-    host = os.environ.get("SYNC_API_HOST", "0.0.0.0")
-    print(f"🧠 Co-Founder Sync API starting on {host}:{port}")
-    uvicorn.run(app, host=host, port=port)
+    import argparse
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--port", type=int, default=int(os.environ.get("SYNC_API_PORT", 9120)))
+    parser.add_argument("--host", default=os.environ.get("SYNC_API_HOST", "0.0.0.0"))
+    args = parser.parse_args()
+    print(f"🧠 Co-Founder Sync API starting on {args.host}:{args.port}")
+    uvicorn.run(app, host=args.host, port=args.port)
