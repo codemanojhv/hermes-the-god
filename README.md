@@ -117,3 +117,15 @@ python laptop-agent/agent.py --api-url http://localhost:9120 --watch
 ---
 
 Built for Rarestar Creative Studio LLP. Manoj H V.
+
+---
+## 🚀 Placement Prep Kit
+
+**AI-powered tools for college placements. ₹99 only.**
+
+🔗 [Landing Page](https://79d41663db1c6e.lhr.life/landing.html)
+📄 [Google Doc](https://docs.google.com/document/d/1tWgl50eTZ5jXObvCC-LRyGYfwUvCNbs0WDTbkGQvwyA/edit)
+💳 UPI: 8310251158@paytm
+
+Includes: Resume scorer, GD prep generator, interview question generator, placement tracker.
+
